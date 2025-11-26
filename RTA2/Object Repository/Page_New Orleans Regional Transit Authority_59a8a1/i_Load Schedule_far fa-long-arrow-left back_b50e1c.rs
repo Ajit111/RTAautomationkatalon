@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_Load Schedule_far fa-long-arrow-left back_b50e1c</name>
+   <tag></tag>
+   <elementGuidId>c5f76700-66d6-42eb-a1db-aa08e51f2e46</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='schedules-screen-2']/div/div/i</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>i.far.fa-long-arrow-left.backbtn-screen-2</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#schedules-screen-2 i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>12e3faed-7d73-46ba-b1d5-c380b7cd32cd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>far fa-long-arrow-left backbtn-screen-2</value>
+      <webElementGuid>a5b85c34-9147-4414-93ce-db1e72d9e79b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-hidden</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>b7321b8f-881a-425e-bb74-d3b335bb129a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;schedules-screen-2&quot;)/div[@class=&quot;timing-container&quot;]/div[@class=&quot;title-bar&quot;]/i[@class=&quot;far fa-long-arrow-left backbtn-screen-2&quot;]</value>
+      <webElementGuid>b4f6d622-da6f-49ef-9e0e-7af78f28adfa</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='schedules-screen-2']/div/div/i</value>
+      <webElementGuid>e5f8eab2-a5c1-4a2f-b144-c408b88c73b2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div/i</value>
+      <webElementGuid>1b6ccaa3-883b-4d73-a8a1-9ec70179f8cf</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

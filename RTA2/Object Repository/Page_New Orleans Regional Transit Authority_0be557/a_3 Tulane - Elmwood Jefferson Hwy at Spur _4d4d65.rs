@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_3 Tulane - Elmwood Jefferson Hwy at Spur _4d4d65</name>
+   <tag></tag>
+   <elementGuidId>1fe4c83f-f8c0-4f44-8bf2-291ea5db5684</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//input[@id='searchAllRoute']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#favdropdownSchedule > div.row > div.float-left > span > a</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;3 Tulane - Elmwood • Jefferson Hwy at Spur Station • Elk Place Tulane&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>d39bd5b9-27ef-4324-92ef-ac58f7fd68d3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>#</value>
+      <webElementGuid>2a2ebb30-a317-461a-8bd0-85bf91f6faa2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-route</name>
+      <type>Main</type>
+      <value>3</value>
+      <webElementGuid>20cba0ea-362e-4ee3-83d9-b06f383e3cad</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-stopid</name>
+      <type>Main</type>
+      <value>753</value>
+      <webElementGuid>276f723a-e9b1-42c9-af56-87b95422406b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-direction</name>
+      <type>Main</type>
+      <value>0</value>
+      <webElementGuid>75766cd4-fb9c-4960-b517-5863b84c245c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>3 Tulane - Elmwood • Jefferson Hwy at Spur Station • Elk Place   Tulane</value>
+      <webElementGuid>afd79a0c-0f33-44d3-9152-3fb8da5424a3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;myTabContent&quot;)/div[@id=&quot;schedules&quot;]/div[@id=&quot;schedules&quot;]/div[@id=&quot;schedules-screen-1&quot;]/div[@id=&quot;home&quot;]/div[@id=&quot;favdropdownSchedule&quot;]/div[@class=&quot;row&quot;]/div[@class=&quot;float-left&quot;]/span[1]/a[1]</value>
+      <webElementGuid>aca52589-cb6f-42b4-8689-13f66a651d1c</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='favdropdownSchedule']/div/div/span/a</value>
+      <webElementGuid>a3e59481-74bd-4797-98b8-d2b6f925b5b6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:link</name>
+      <type>Main</type>
+      <value>(//a[contains(text(),'3 Tulane - Elmwood • Jefferson Hwy at Spur Station • Elk Place   Tulane')])[2]</value>
+      <webElementGuid>3912b5b2-a5f6-4dcc-bed2-b6981d68d6b8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='down'])[2]/following::a[1]</value>
+      <webElementGuid>455b9c5a-57d2-4842-a563-b2c79458260b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Use interactive map'])[1]/preceding::a[4]</value>
+      <webElementGuid>313420b8-04df-48da-b811-aaedc40b8954</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Save as favorite'])[2]/preceding::a[4]</value>
+      <webElementGuid>8dc49eec-d376-490a-9a5e-37d967ef2f72</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>(//a[contains(@href, '#')])[19]</value>
+      <webElementGuid>570bfdae-43d5-4d27-8fff-9009ecff38b7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/div/div/span/a</value>
+      <webElementGuid>2427e89b-2d97-44c6-957e-0147ba1f528e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '#' and (text() = '3 Tulane - Elmwood • Jefferson Hwy at Spur Station • Elk Place   Tulane' or . = '3 Tulane - Elmwood • Jefferson Hwy at Spur Station • Elk Place   Tulane')]</value>
+      <webElementGuid>1c329f72-c38d-426f-b132-c5d19caca17b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>li_S. Carrollton at Forshey</name>
+   <tag></tag>
+   <elementGuidId>68dabeeb-72f8-4308-a2d2-94f0bbc0399e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(//li[@onclick='getRouteSchedule(this)'])[28]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>li[title=&quot;S. Carrollton at Forshey&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=listitem[name=&quot;S. Carrollton at Forshey&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>li</value>
+      <webElementGuid>1e745519-2626-4409-b50f-2f8dc7952ab7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>onclick</name>
+      <type>Main</type>
+      <value>getRouteSchedule(this)</value>
+      <webElementGuid>bfbf6f46-ae7f-40af-974c-bb47d433271f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-id</name>
+      <type>Main</type>
+      <value>731</value>
+      <webElementGuid>5a896def-4349-48d2-98fa-cfc88f22af01</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-text</name>
+      <type>Main</type>
+      <value>S. Carrollton at Forshey</value>
+      <webElementGuid>72c309f7-5874-4e45-a893-4f99dde2c516</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>S. Carrollton at Forshey</value>
+      <webElementGuid>ae6ee6de-35d8-4dad-a9fc-b43727535bb5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>S. Carrollton at Forshey</value>
+      <webElementGuid>f87f7c2a-4e89-4728-8882-b317b8973087</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;routeoutstops&quot;)/li[28]</value>
+      <webElementGuid>1ada8235-61cb-44ff-adfa-6a4dbc64462b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>(//li[@onclick='getRouteSchedule(this)'])[28]</value>
+      <webElementGuid>cdc9625d-955e-4cf1-9069-c1c03ce67825</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//ul[@id='routeoutstops']/li[28]</value>
+      <webElementGuid>0851164d-003f-4352-8f64-2ca3d5ccb52e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='S. Carrollton at Earhart'])[1]/following::li[1]</value>
+      <webElementGuid>74708d5f-b13e-4b7e-a6a4-24441d23b0bf</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='S. Carrollton at Pritchard'])[1]/following::li[2]</value>
+      <webElementGuid>b2eb025e-581c-4b24-9e25-ec1860c64d34</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='S. Carrollton at Palm'])[1]/preceding::li[1]</value>
+      <webElementGuid>2a7da4e0-996e-4b45-a70c-0ccd0d358235</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='S. Carrollton at Washington'])[1]/preceding::li[2]</value>
+      <webElementGuid>80b62daa-16b8-4958-89f3-6a3a86f8d479</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='S. Carrollton at Forshey']/parent::*</value>
+      <webElementGuid>efd92e84-f2b9-41c2-9a26-a754482351bc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div/ul/li[28]</value>
+      <webElementGuid>7f07c1bf-e5b2-4467-a39a-7b9834716004</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//li[@title = 'S. Carrollton at Forshey' and (text() = 'S. Carrollton at Forshey' or . = 'S. Carrollton at Forshey')]</value>
+      <webElementGuid>19fb885c-78e4-4937-b4ef-07187bcbfc0d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

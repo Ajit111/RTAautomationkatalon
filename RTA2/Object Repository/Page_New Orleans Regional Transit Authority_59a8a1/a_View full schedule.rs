@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_View full schedule</name>
+   <tag></tag>
+   <elementGuidId>c51957ad-f841-4e72-8f6f-cf1b5352cdce</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//a[@id='lnk_routePDF']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#lnk_routePDF</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;View full schedule&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>9a959fe3-6ca7-41d4-b349-3f2ee605a582</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/RTA/media/RTABusPDFSchedules/route_3.pdf</value>
+      <webElementGuid>f5bba489-a492-4147-9f87-ecb48d27868d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>lnk_routePDF</value>
+      <webElementGuid>671919e5-0763-4335-895e-0bfab8bd1e5c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>View full schedule</value>
+      <webElementGuid>3bd9545e-7978-409c-adcb-81eca349602e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;lnk_routePDF&quot;)</value>
+      <webElementGuid>e52dc427-f6d3-49ce-bbce-cc61960aa8a7</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//a[@id='lnk_routePDF']</value>
+      <webElementGuid>eb14df38-f733-4935-b0f8-d4dc7cdf043b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='schedules-screen-2']/div/div[5]/a[2]</value>
+      <webElementGuid>dc4917f0-c07a-4625-a449-3ff6c2136d54</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:link</name>
+      <type>Main</type>
+      <value>//a[contains(text(),'View full schedule')]</value>
+      <webElementGuid>914df4a8-37e1-47ec-9a9f-aaa487049be6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Submit'])[1]/following::a[2]</value>
+      <webElementGuid>9c93c8f6-501d-4281-81b6-594c9c27f889</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Real-Time Vehicles'])[1]/preceding::a[1]</value>
+      <webElementGuid>7ce61700-16d9-4a3c-8eab-8163a96b8764</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='View All Stops'])[1]/preceding::a[1]</value>
+      <webElementGuid>ba995f51-ff91-4af6-969f-3e5787df780b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='View full schedule']/parent::*</value>
+      <webElementGuid>1cd5ca0f-ce48-493c-ae69-1bdd7cc83597</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>(//a[contains(@href, '/RTA/media/RTABusPDFSchedules/route_3.pdf')])[2]</value>
+      <webElementGuid>75e10b38-eafa-4870-a50e-57ba7e98247d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[5]/a[2]</value>
+      <webElementGuid>c2e8d956-7e20-42c9-9859-462435b26f9f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/RTA/media/RTABusPDFSchedules/route_3.pdf' and @id = 'lnk_routePDF' and (text() = 'View full schedule' or . = 'View full schedule')]</value>
+      <webElementGuid>539aae7a-bbac-4165-b084-7a1280c58cd6</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

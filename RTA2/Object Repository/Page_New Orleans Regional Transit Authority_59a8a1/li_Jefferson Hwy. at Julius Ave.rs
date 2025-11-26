@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>li_Jefferson Hwy. at Julius Ave</name>
+   <tag></tag>
+   <elementGuidId>8efc449a-2822-4397-8bf8-4f61e2e8b682</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(//li[@onclick='getRouteSchedule(this)'])[6]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>li[title=&quot;Jefferson Hwy. at Julius Ave.&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=listitem[name=&quot;Jefferson Hwy. at Julius Ave.&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>li</value>
+      <webElementGuid>5e349fe7-dca9-4142-9367-9d0ea82333e2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>onclick</name>
+      <type>Main</type>
+      <value>getRouteSchedule(this)</value>
+      <webElementGuid>a9c32438-ac17-4950-b618-f0c32bd86efe</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-id</name>
+      <type>Main</type>
+      <value>8912</value>
+      <webElementGuid>6781fd22-482a-4321-9e16-e6939d41898d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-text</name>
+      <type>Main</type>
+      <value>Jefferson Hwy. at Julius Ave.</value>
+      <webElementGuid>3c23029e-e93c-4019-9d6f-52a51117794b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>Jefferson Hwy. at Julius Ave.</value>
+      <webElementGuid>42c60e6c-b736-446f-a12e-ed6141424805</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Jefferson Hwy. at Julius Ave.</value>
+      <webElementGuid>39038451-8f53-4acc-80d4-a5a0c1880225</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;routeoutstops&quot;)/li[6]</value>
+      <webElementGuid>81f6f3d8-9712-4b00-9306-c1c50b8536ee</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>(//li[@onclick='getRouteSchedule(this)'])[6]</value>
+      <webElementGuid>2b4c4aef-ca2b-4748-a190-2c12cf38a214</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//ul[@id='routeoutstops']/li[6]</value>
+      <webElementGuid>f4eb9454-5726-4da8-9fb9-90f3941322c4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Jefferson Hwy. at Central Ave.'])[1]/following::li[1]</value>
+      <webElementGuid>1bad620d-f579-4d26-bd50-68e1b296760f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Jefferson Hwy. at St George Ave.'])[1]/following::li[2]</value>
+      <webElementGuid>0475955e-1cab-4890-bccd-df1616d83597</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Jefferson Hwy. at Shrewsbury Ct.'])[1]/preceding::li[1]</value>
+      <webElementGuid>7224a4f6-fe99-4dd1-9bf0-8ba08db36a31</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Jefferson at Causeway'])[2]/preceding::li[2]</value>
+      <webElementGuid>f015a661-a573-4606-b256-b727748688ea</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Jefferson Hwy. at Julius Ave.']/parent::*</value>
+      <webElementGuid>c5d4bde3-f6cf-4794-bf67-a50c7a825a32</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div/ul/li[6]</value>
+      <webElementGuid>5442fe9d-49e3-4dbb-8651-0477d9ce5d9e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//li[@title = 'Jefferson Hwy. at Julius Ave.' and (text() = 'Jefferson Hwy. at Julius Ave.' or . = 'Jefferson Hwy. at Julius Ave.')]</value>
+      <webElementGuid>5c8c37b1-1ea7-475d-a914-9152bb4a707d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

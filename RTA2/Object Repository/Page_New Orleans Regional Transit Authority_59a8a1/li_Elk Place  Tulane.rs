@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>li_Elk Place  Tulane</name>
+   <tag></tag>
+   <elementGuidId>e8210bd1-3a3b-4e0e-8113-a7be06ce9b61</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(//li[@onclick='getRouteSchedule(this)'])[51]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#routeinstops > li[title=&quot;Elk Place + Tulane&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=listitem[name=&quot;Elk Place + Tulane&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>li</value>
+      <webElementGuid>1f2438ec-e595-4144-8b4e-1d5407a6922b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>onclick</name>
+      <type>Main</type>
+      <value>getRouteSchedule(this)</value>
+      <webElementGuid>c42ee089-c7ff-475c-a8e1-178db1ee7b79</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-id</name>
+      <type>Main</type>
+      <value>753</value>
+      <webElementGuid>e385efa0-1c80-43bc-8f35-8608af3602b7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-text</name>
+      <type>Main</type>
+      <value>Elk Place + Tulane</value>
+      <webElementGuid>3bffc356-c7f1-45f6-92ae-fad7ac3832d5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>Elk Place + Tulane</value>
+      <webElementGuid>b0852f8c-6b7f-4896-98a7-38388a6a2de6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Elk Place + Tulane</value>
+      <webElementGuid>c5198c04-434d-454f-b764-92f955be0bdd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;routeinstops&quot;)/li[1]</value>
+      <webElementGuid>3d794d35-1542-4a20-9cbc-0cf97949d652</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>(//li[@onclick='getRouteSchedule(this)'])[51]</value>
+      <webElementGuid>020fea54-a7b2-44e0-a41b-67bb4d1a4794</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//ul[@id='routeinstops']/li</value>
+      <webElementGuid>fe2fdcd5-f1a6-4372-b917-7414fde0018d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Elk Place + Tulane'])[2]/following::li[1]</value>
+      <webElementGuid>3fbb6bad-587b-4e28-80f9-a7b3b3a62f90</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Saratoga + Canal'])[1]/following::li[2]</value>
+      <webElementGuid>dc5382c0-9838-4f45-8673-c3cb0e44a608</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tulane Ave. at S. Villere St.'])[1]/preceding::li[1]</value>
+      <webElementGuid>2ef64ed8-34a9-4bf8-aa20-7faa5a075ce6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tulane Ave. at S. Claiborne Ave.'])[1]/preceding::li[2]</value>
+      <webElementGuid>de0acb81-f39c-4308-af76-9abef4bf3217</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div[2]/ul/li</value>
+      <webElementGuid>55ff60a7-12db-442a-9f0a-3d45f06c1f75</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//li[@title = 'Elk Place + Tulane' and (text() = 'Elk Place + Tulane' or . = 'Elk Place + Tulane')]</value>
+      <webElementGuid>b4d48740-7f9c-42e8-9abc-96093c194a70</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

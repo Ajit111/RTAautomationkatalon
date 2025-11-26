@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>li_Jefferson Hwy at Spur Station</name>
+   <tag></tag>
+   <elementGuidId>72bae060-1c24-4084-9502-a0da55eb8aaf</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(//li[@onclick='getRouteSchedule(this)'])[104]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#routeinstops > li[title=&quot;Jefferson Hwy at Spur Station&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=listitem[name=&quot;Jefferson Hwy at Spur Station&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>li</value>
+      <webElementGuid>ed5cc3c9-0248-4714-9ff9-bd156ab00b47</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>onclick</name>
+      <type>Main</type>
+      <value>getRouteSchedule(this)</value>
+      <webElementGuid>86427e61-c59b-47bc-a5b8-cf81e95f14cf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-id</name>
+      <type>Main</type>
+      <value>8858</value>
+      <webElementGuid>71d220b3-5cef-4374-8226-01b9ceea5fb8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-text</name>
+      <type>Main</type>
+      <value>Jefferson Hwy at Spur Station</value>
+      <webElementGuid>2a78f339-ae20-44b0-b4ad-d99d4ea78179</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>Jefferson Hwy at Spur Station</value>
+      <webElementGuid>687de294-5a0f-4bd1-896f-e9547b4b4863</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Jefferson Hwy at Spur Station</value>
+      <webElementGuid>931757b4-3186-4e5c-a3fa-03feaaa91157</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;routeinstops&quot;)/li[54]</value>
+      <webElementGuid>9cb82be6-6f95-422f-a9d9-893cf2102943</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>(//li[@onclick='getRouteSchedule(this)'])[104]</value>
+      <webElementGuid>c09a7d96-a0fd-4a86-89d5-d6a1306f5fe1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//ul[@id='routeinstops']/li[54]</value>
+      <webElementGuid>b7792aee-dee0-4aec-9760-be50dd0acedd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Edwards Ave. at Jefferson Hwy.'])[1]/following::li[1]</value>
+      <webElementGuid>ad80ffc0-79fe-495f-be67-6f525bcad873</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Edwards Ave. at Susitna Dr.'])[1]/following::li[2]</value>
+      <webElementGuid>c5d86423-78d2-478e-84a6-b401a8f69299</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='down'])[3]/preceding::li[1]</value>
+      <webElementGuid>e58e7c6f-7924-449c-b372-d325d7feab2a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//li[54]</value>
+      <webElementGuid>368bd8b7-dab5-4368-b9e9-b02b9ea3f82b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//li[@title = 'Jefferson Hwy at Spur Station' and (text() = 'Jefferson Hwy at Spur Station' or . = 'Jefferson Hwy at Spur Station')]</value>
+      <webElementGuid>425dcfb4-8c9f-434e-a0bc-97a4faef774e</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

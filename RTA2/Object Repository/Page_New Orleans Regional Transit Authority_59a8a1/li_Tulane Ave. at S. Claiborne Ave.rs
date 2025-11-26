@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>li_Tulane Ave. at S. Claiborne Ave</name>
+   <tag></tag>
+   <elementGuidId>26984679-0ae8-400c-982c-b14bcb905043</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(//li[@onclick='getRouteSchedule(this)'])[53]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>li[title=&quot;Tulane Ave. at S. Claiborne Ave.&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=listitem[name=&quot;Tulane Ave. at S. Claiborne Ave.&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>li</value>
+      <webElementGuid>83db22f5-60d3-4842-b51b-dfdb9698845a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>onclick</name>
+      <type>Main</type>
+      <value>getRouteSchedule(this)</value>
+      <webElementGuid>a1989e55-a568-4f61-a9dc-3025bf55e17a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-id</name>
+      <type>Main</type>
+      <value>755</value>
+      <webElementGuid>0b7e51a2-1746-4c21-9e7b-3603791ca9dd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-text</name>
+      <type>Main</type>
+      <value>Tulane Ave. at S. Claiborne Ave.</value>
+      <webElementGuid>1129662e-fbca-4e32-83f5-a8d395c55cad</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>Tulane Ave. at S. Claiborne Ave.</value>
+      <webElementGuid>9583a228-f295-43fd-8b93-e1be6730de1c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Tulane Ave. at S. Claiborne Ave.</value>
+      <webElementGuid>728a441e-a720-4150-a84a-24fb8831526b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;routeinstops&quot;)/li[3]</value>
+      <webElementGuid>a83f02d1-364c-485a-9fc4-80d51dc7b5ee</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>(//li[@onclick='getRouteSchedule(this)'])[53]</value>
+      <webElementGuid>498e25b6-33b3-45ee-ad13-74747da9ca69</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//ul[@id='routeinstops']/li[3]</value>
+      <webElementGuid>2e1e1c62-39f9-4867-aef0-930e33f24193</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tulane Ave. at S. Villere St.'])[1]/following::li[1]</value>
+      <webElementGuid>0cc4f61f-08e3-4ade-8217-7a4d33485744</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Elk Place + Tulane'])[3]/following::li[2]</value>
+      <webElementGuid>2ee9b41e-f547-4b16-9269-aeac34d42093</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tulane at S. Roman'])[2]/preceding::li[1]</value>
+      <webElementGuid>320ca6de-1e4f-474b-ae3e-95c52b70812d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tulane at S. Prieur'])[2]/preceding::li[2]</value>
+      <webElementGuid>3aedcfb8-da5b-426a-987f-c743c63d662f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Tulane Ave. at S. Claiborne Ave.']/parent::*</value>
+      <webElementGuid>e92ca558-b30c-4e32-b1b5-3a8a93d9ce3a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div[2]/ul/li[3]</value>
+      <webElementGuid>a48d1d55-27f6-448b-b1e4-33acfd8665b7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//li[@title = 'Tulane Ave. at S. Claiborne Ave.' and (text() = 'Tulane Ave. at S. Claiborne Ave.' or . = 'Tulane Ave. at S. Claiborne Ave.')]</value>
+      <webElementGuid>6561589a-de4d-411b-a0fc-7a1c25d6d0d5</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

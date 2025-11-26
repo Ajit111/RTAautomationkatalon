@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>li_3 Tulane - Elmwood</name>
+   <tag></tag>
+   <elementGuidId>3d59ebe7-2437-4dd1-a476-233512fd5a86</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//section[@id='allRoute']/ul/li/ul/li</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>li.homeRouteName</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=listitem[name=&quot;3 Tulane - Elmwood&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>li</value>
+      <webElementGuid>acadff92-c3bb-44fe-b627-ff79db644216</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>homeRouteName</value>
+      <webElementGuid>b6a0418a-0f73-4bc8-95b3-cb3df65ba2d5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-id</name>
+      <type>Main</type>
+      <value>3</value>
+      <webElementGuid>cbc10883-586a-4f4f-a7c4-6dee1107a2ac</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>3 Tulane - Elmwood</value>
+      <webElementGuid>d8c4d81c-3ba5-45be-86d3-12bbf8222bce</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>3 Tulane - Elmwood</value>
+      <webElementGuid>eb07e5c3-0e7c-4094-94fd-1809bbbb19a9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;allRoute&quot;)/ul[@class=&quot;all-route p-0&quot;]/li[1]/ul[@class=&quot;p-0&quot;]/li[@class=&quot;homeRouteName&quot;]</value>
+      <webElementGuid>083cf48c-dfa1-49ee-9a34-68f6f505841b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//section[@id='allRoute']/ul/li/ul/li</value>
+      <webElementGuid>85e4fa98-b7c8-49ae-9822-2bc6c12dcee2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='All Route'])[1]/following::li[2]</value>
+      <webElementGuid>cd67647a-35da-4a5c-892a-60e69f99aec2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//section/ul/li/ul/li</value>
+      <webElementGuid>79909074-a697-4c3e-baf5-34a7861734ec</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//li[@title = '3 Tulane - Elmwood' and (text() = '3 Tulane - Elmwood' or . = '3 Tulane - Elmwood')]</value>
+      <webElementGuid>cf989433-d371-4c49-8302-8b91f2a6eb75</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
