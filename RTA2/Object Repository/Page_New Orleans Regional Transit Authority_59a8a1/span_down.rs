@@ -6,12 +6,12 @@
    <elementGuidId>3e4f29a3-7689-4b82-b400-9e87c311f888</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>//span[@id='chage-arrow-1']</value>
-      </entry>
-      <entry>
          <key>CSS</key>
          <value>#chage-arrow-1</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//span[@id='chage-arrow-1']</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -29,7 +29,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>span</value>
-      <webElementGuid>100ee8fb-a20d-4d62-bbda-5b41164e7047</webElementGuid>
+      <webElementGuid>540491d4-a5ea-43de-a70c-965c5b15e56c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -37,7 +37,7 @@
       <name>title</name>
       <type>Main</type>
       <value>End</value>
-      <webElementGuid>8a095290-eeaa-4edd-a4c7-dd9ab95af34e</webElementGuid>
+      <webElementGuid>9a372519-3eca-41b6-8f3d-f94eef049544</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -45,7 +45,7 @@
       <name>id</name>
       <type>Main</type>
       <value>chage-arrow-1</value>
-      <webElementGuid>29b5b658-a543-40fd-a7b1-d22d058f244d</webElementGuid>
+      <webElementGuid>254190b8-f5da-478f-9414-814262e0fa9e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -53,7 +53,7 @@
       <name>class</name>
       <type>Main</type>
       <value>arrow down</value>
-      <webElementGuid>c505660b-01c0-4d04-8e99-2c2e4fc1e961</webElementGuid>
+      <webElementGuid>de2eeb6d-a916-4d09-a6a6-f927c74d3427</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -61,7 +61,7 @@
       <name>text</name>
       <type>Main</type>
       <value>down</value>
-      <webElementGuid>190718af-bb4d-4e07-94e3-b1227d047598</webElementGuid>
+      <webElementGuid>7947a690-c235-4443-98b6-fc2094f55e9e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -69,7 +69,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;chage-arrow-1&quot;)</value>
-      <webElementGuid>485bd7e1-48b8-4c3f-9b18-3016c143b0c9</webElementGuid>
+      <webElementGuid>203a2fe1-f1e4-46b1-98e9-6de5c7a4b3ad</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -77,7 +77,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//span[@id='chage-arrow-1']</value>
-      <webElementGuid>717ffc75-1c7a-4ac4-b21b-43e11f3b9c7d</webElementGuid>
+      <webElementGuid>56a78ab1-82bc-422e-b04a-b8172fbdecd1</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -85,23 +85,31 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='home']/div[3]/div/div/button/span</value>
-      <webElementGuid>8ad803c7-541e-4745-81b2-f048ddf544b7</webElementGuid>
+      <webElementGuid>9eff2c0f-104b-4644-9aae-8c31a1a8a639</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:neighbor</name>
       <type>Main</type>
-      <value>(.//*[normalize-space(text()) and normalize-space(.)='Use interactive map'])[1]/preceding::span[8]</value>
-      <webElementGuid>ac4f2181-96c0-44a0-89af-238214a915a4</webElementGuid>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='To Jefferson Hwy at Spur Station'])[1]/following::span[1]</value>
+      <webElementGuid>da9c7eda-1863-49a0-981f-141099fd8e35</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:neighbor</name>
       <type>Main</type>
-      <value>(.//*[normalize-space(text()) and normalize-space(.)='Save as favorite'])[2]/preceding::span[11]</value>
-      <webElementGuid>bdcd6602-2b72-40ab-bb87-270c854cbf92</webElementGuid>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Use interactive map'])[1]/preceding::span[6]</value>
+      <webElementGuid>1b11e77b-73b7-4b81-ab58-46bc0923e5c5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Save as favorite'])[2]/preceding::span[9]</value>
+      <webElementGuid>6a017e97-578c-473b-8e7b-3cc1f74ca4dc</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -109,7 +117,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[3]/div/div/div[3]/div/div/button/span</value>
-      <webElementGuid>0745753b-f3f3-4536-9e53-fd91268284b8</webElementGuid>
+      <webElementGuid>47c794b5-b120-4f3b-931a-30ee71e42826</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -117,6 +125,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//span[@title = 'End' and @id = 'chage-arrow-1' and (text() = 'down' or . = 'down')]</value>
-      <webElementGuid>827f5ca6-dbe0-4f2c-adfe-38aca539f161</webElementGuid>
+      <webElementGuid>9d4a7372-8d38-4c52-9bbd-ce7463c3c348</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

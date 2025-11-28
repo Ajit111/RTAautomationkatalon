@@ -7,7 +7,7 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>(.//*[normalize-space(text()) and normalize-space(.)='#'])[1]/following::*[name()='svg'][1]</value>
+         <value>//*[@id=&quot;routeinstops&quot;]/li[1]</value>
       </entry>
       <entry>
          <key>CSS</key>
@@ -29,7 +29,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>svg</value>
-      <webElementGuid>3b6336e8-9880-408d-8ec8-3f29752f713f</webElementGuid>
+      <webElementGuid>85e3d6cc-00c4-402d-9aa9-c79ac0aa470e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -37,7 +37,7 @@
       <name>class</name>
       <type>Main</type>
       <value>star</value>
-      <webElementGuid>4f2f352a-1d66-4989-8a6a-865f6de0008d</webElementGuid>
+      <webElementGuid>19fe7ca8-2150-465e-8dfd-3031ed822bda</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,7 +45,7 @@
       <name>xmlns</name>
       <type>Main</type>
       <value>http://www.w3.org/2000/svg</value>
-      <webElementGuid>6f4af931-4ecb-465c-91c6-2731c32c7383</webElementGuid>
+      <webElementGuid>d149dd57-cab4-4033-86f4-27d0713c4018</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -53,7 +53,7 @@
       <name>viewBox</name>
       <type>Main</type>
       <value>0 0 640 640</value>
-      <webElementGuid>0e3dd96b-e595-4ed5-a676-7d96eee84ecb</webElementGuid>
+      <webElementGuid>2d5fe179-f2f1-40ab-a7f9-aff868bd456b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -61,7 +61,7 @@
       <name>title</name>
       <type>Main</type>
       <value>Favorite this arrival</value>
-      <webElementGuid>f277f53f-9db4-4a78-9f50-a58b4d3972a4</webElementGuid>
+      <webElementGuid>0ecc151b-b096-4727-a854-b512f2f920e3</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -69,7 +69,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;favStar&quot;)/svg[@class=&quot;star&quot;]</value>
-      <webElementGuid>03632744-9071-4bff-887d-097bf38ac609</webElementGuid>
+      <webElementGuid>d92968c7-4e45-46fb-8468-c90d87b54b3a</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -77,7 +77,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='#'])[1]/following::*[name()='svg'][1]</value>
-      <webElementGuid>74bc00f2-1b98-434a-a203-0eb5ba38c258</webElementGuid>
+      <webElementGuid>a703a12d-e2e3-4fa5-984e-810a41551935</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -85,7 +85,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Elk Place + Tulane'])[3]/following::*[name()='svg'][1]</value>
-      <webElementGuid>f0de5fb3-f0a7-4043-bb58-0ed039b5e24a</webElementGuid>
+      <webElementGuid>986725cf-cc14-4d32-9daa-5a6b2f8c7fb4</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -93,7 +93,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='MAX Green Line runs every 15 minutes or better most of the day, every day.'])[1]/preceding::*[name()='svg'][1]</value>
-      <webElementGuid>779c88c2-9ef9-4d98-8ce2-2c023d5d67e3</webElementGuid>
+      <webElementGuid>c3b3be7c-c6cc-4f50-8b2f-41deaf473c46</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -101,6 +101,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//svg[@title = 'Favorite this arrival']</value>
-      <webElementGuid>d30dffcf-e245-4672-a8cd-a95636a7aeb2</webElementGuid>
+      <webElementGuid>dafcdb14-2e57-47aa-93c6-4cbafb94155e</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

@@ -6,12 +6,12 @@
    <elementGuidId>6213122a-d434-4dcb-b96e-981c28d5f7bd</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>(.//*[normalize-space(text()) and normalize-space(.)='#3 Tulane - Elmwood'])[1]/following::*[name()='svg'][1]</value>
-      </entry>
-      <entry>
          <key>CSS</key>
          <value>svg.star</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id=&quot;routeoutstops&quot;]/li[1]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -29,7 +29,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>svg</value>
-      <webElementGuid>3fd7f281-54f9-46b4-957f-cf7845e70404</webElementGuid>
+      <webElementGuid>1bbeb1f5-16fe-44d3-a045-8d6e959dd62c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -37,7 +37,7 @@
       <name>class</name>
       <type>Main</type>
       <value>star</value>
-      <webElementGuid>0dcd6db6-4fc6-4901-8c8f-596db9bba129</webElementGuid>
+      <webElementGuid>7bce5b4f-a60f-474c-b8f0-3ca8742c614d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,7 +45,7 @@
       <name>xmlns</name>
       <type>Main</type>
       <value>http://www.w3.org/2000/svg</value>
-      <webElementGuid>ede28b7f-1d48-44b7-ac1c-5a881a58e742</webElementGuid>
+      <webElementGuid>59cebfdd-0e90-4b92-8628-01b84bf94ca2</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -53,7 +53,7 @@
       <name>viewBox</name>
       <type>Main</type>
       <value>0 0 640 640</value>
-      <webElementGuid>6325e8a5-7473-4c14-aeb8-dd300053e9b6</webElementGuid>
+      <webElementGuid>3cf576bf-72bf-4618-b987-41d24066c446</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -61,7 +61,7 @@
       <name>title</name>
       <type>Main</type>
       <value>Favorite this arrival</value>
-      <webElementGuid>c1d74b79-80c4-4f6d-9f5c-261bab436a5e</webElementGuid>
+      <webElementGuid>e55a00a1-0860-412b-be44-cb550acb1036</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -69,7 +69,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;favStar&quot;)/svg[@class=&quot;star&quot;]</value>
-      <webElementGuid>7734023f-9ff9-40be-9b82-29da7d20f19d</webElementGuid>
+      <webElementGuid>77fe01b9-8f6d-46d4-a06f-f9867c9eaa1a</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -77,15 +77,15 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='#3 Tulane - Elmwood'])[1]/following::*[name()='svg'][1]</value>
-      <webElementGuid>25ad2b4f-8fb7-4b00-9881-403b201e7dbd</webElementGuid>
+      <webElementGuid>14836a76-e292-4d6c-a105-e2ae4c72552c</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:neighbor</name>
       <type>Main</type>
-      <value>(.//*[normalize-space(text()) and normalize-space(.)='Elk Place + Tulane'])[5]/following::*[name()='svg'][1]</value>
-      <webElementGuid>de4699ec-dcc3-456a-9233-3a0958e18322</webElementGuid>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Jefferson at Causeway'])[6]/following::*[name()='svg'][1]</value>
+      <webElementGuid>c33f8e24-be1e-4d8c-aa12-a13917f13201</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -93,7 +93,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='MAX Green Line runs every 15 minutes or better most of the day, every day.'])[1]/preceding::*[name()='svg'][1]</value>
-      <webElementGuid>2bef60e8-e97a-4414-a80b-827f65aa4dcd</webElementGuid>
+      <webElementGuid>b56fc8db-8cac-49c8-af90-79b8fd319a8a</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -101,6 +101,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//svg[@title = 'Favorite this arrival']</value>
-      <webElementGuid>0008761e-d962-4cfe-b7bb-01bafdf56642</webElementGuid>
+      <webElementGuid>fc5f56b9-153e-473f-80b7-f89fe164407d</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

@@ -6,12 +6,12 @@
    <elementGuidId>ad76c445-6924-4586-a579-882545ac7a89</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>//li[@onclick='getRouteSchedule(this)']</value>
-      </entry>
-      <entry>
          <key>CSS</key>
          <value>li[title=&quot;Jefferson at Causeway&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//li[@title='3 Tulane - Elmwood']</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -29,7 +29,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>li</value>
-      <webElementGuid>fb8b8d5b-7ce2-4fb3-ad90-1f2b7450dd52</webElementGuid>
+      <webElementGuid>a742849d-8f23-40f1-b718-4f00a3b86e14</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -37,7 +37,7 @@
       <name>onclick</name>
       <type>Main</type>
       <value>getRouteSchedule(this)</value>
-      <webElementGuid>143fa2d2-1cc5-4151-8b6e-1a3c592f1b4f</webElementGuid>
+      <webElementGuid>6e96b0b6-55e1-4246-858a-8fbd2b26c1dd</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,7 +45,7 @@
       <name>data-id</name>
       <type>Main</type>
       <value>8723</value>
-      <webElementGuid>844c974f-ec77-4ff9-bfcf-6f705d56b353</webElementGuid>
+      <webElementGuid>0f1eb1c3-0ec3-4108-a8eb-3287b2287ce0</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -53,7 +53,7 @@
       <name>data-text</name>
       <type>Main</type>
       <value>Jefferson at Causeway</value>
-      <webElementGuid>9db1c083-2118-4e34-bf1a-3e28e7a710d8</webElementGuid>
+      <webElementGuid>37092dd3-f2f0-491a-b6ad-612a24dd7724</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -61,7 +61,7 @@
       <name>title</name>
       <type>Main</type>
       <value>Jefferson at Causeway</value>
-      <webElementGuid>bf5341ab-fbbe-4acc-a938-68ab22f3540c</webElementGuid>
+      <webElementGuid>88329ac5-35e6-424a-a52b-a24dcb68bb60</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -69,7 +69,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Jefferson at Causeway</value>
-      <webElementGuid>33467e51-a103-4576-9d42-677d53e879e8</webElementGuid>
+      <webElementGuid>938eb330-2112-431e-ad15-42df7ea148ba</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -77,7 +77,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;routeoutstops&quot;)/li[1]</value>
-      <webElementGuid>5207fc3b-e7af-4d75-b271-5d0dccdd7335</webElementGuid>
+      <webElementGuid>c13ce40c-c794-4416-9784-f8eb207dfdea</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -85,7 +85,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//li[@onclick='getRouteSchedule(this)']</value>
-      <webElementGuid>dd1aa70d-0f6f-4381-86c0-a3d47a9e1e1a</webElementGuid>
+      <webElementGuid>dafbbd12-f9c1-4f72-a3e0-9e68b64fb27a</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -93,7 +93,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//ul[@id='routeoutstops']/li</value>
-      <webElementGuid>36585045-1d2f-4391-9355-8d83097ffdc3</webElementGuid>
+      <webElementGuid>0a83ee24-3f9c-4713-97f9-63fb2faf1ec0</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -101,7 +101,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='To Jefferson Hwy at Spur Station'])[1]/following::li[1]</value>
-      <webElementGuid>9575e9b3-85bb-4119-bfb7-1a0652c708ec</webElementGuid>
+      <webElementGuid>6e34b7b6-2d52-4b8b-8218-538bc3c7e815</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -109,7 +109,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='To Elk Place + Tulane'])[1]/following::li[2]</value>
-      <webElementGuid>65b3eea0-3579-46cd-a3fd-2ab6669ae1d2</webElementGuid>
+      <webElementGuid>4fbf220b-655b-4838-b1d3-051b8f5be767</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -117,7 +117,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Jefferson Hwy at Spur Station'])[2]/preceding::li[1]</value>
-      <webElementGuid>a51dacf0-01e9-4d9b-b5ae-c8c89f083a80</webElementGuid>
+      <webElementGuid>fdbc571e-f340-4073-ba81-9d3bb1536f5a</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -125,7 +125,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Jefferson Hwy. at Walmart'])[1]/preceding::li[2]</value>
-      <webElementGuid>e7a86a0f-0ff9-4801-a982-56193292a50a</webElementGuid>
+      <webElementGuid>5a604453-4222-4c9a-ad83-35baa46fca64</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -133,7 +133,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='Jefferson at Causeway']/parent::*</value>
-      <webElementGuid>5625070c-0574-4df3-ab36-b0804ecffcd5</webElementGuid>
+      <webElementGuid>03fb8737-3198-4f76-8dc7-0ac8986feed2</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -141,7 +141,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[2]/div/ul/li</value>
-      <webElementGuid>6a178b80-1406-4aa1-a866-213ab9283ff7</webElementGuid>
+      <webElementGuid>c700119a-2070-4346-bdb0-d3e60dc3ea60</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -149,6 +149,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//li[@title = 'Jefferson at Causeway' and (text() = 'Jefferson at Causeway' or . = 'Jefferson at Causeway')]</value>
-      <webElementGuid>668b028f-5429-4c5c-a59a-f29d1600409e</webElementGuid>
+      <webElementGuid>daf32a2a-97ee-4b0b-b949-6efbb7d747f0</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

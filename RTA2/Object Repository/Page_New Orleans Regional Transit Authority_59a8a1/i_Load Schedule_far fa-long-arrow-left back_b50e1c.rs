@@ -6,12 +6,12 @@
    <elementGuidId>c5f76700-66d6-42eb-a1db-aa08e51f2e46</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>//div[@id='schedules-screen-2']/div/div/i</value>
-      </entry>
-      <entry>
          <key>CSS</key>
          <value>i.far.fa-long-arrow-left.backbtn-screen-2</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='schedules-screen-2']/div/div/i</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -29,7 +29,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>i</value>
-      <webElementGuid>12e3faed-7d73-46ba-b1d5-c380b7cd32cd</webElementGuid>
+      <webElementGuid>22e79c8c-1613-4ef8-b889-68030cda46d5</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -37,7 +37,7 @@
       <name>class</name>
       <type>Main</type>
       <value>far fa-long-arrow-left backbtn-screen-2</value>
-      <webElementGuid>a5b85c34-9147-4414-93ce-db1e72d9e79b</webElementGuid>
+      <webElementGuid>b1717d4f-a96c-41b9-a9c5-21b02687c240</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,7 +45,7 @@
       <name>aria-hidden</name>
       <type>Main</type>
       <value>true</value>
-      <webElementGuid>b7321b8f-881a-425e-bb74-d3b335bb129a</webElementGuid>
+      <webElementGuid>df7d63bd-e151-4e0c-967c-e2dcdebdb5b3</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -53,7 +53,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;schedules-screen-2&quot;)/div[@class=&quot;timing-container&quot;]/div[@class=&quot;title-bar&quot;]/i[@class=&quot;far fa-long-arrow-left backbtn-screen-2&quot;]</value>
-      <webElementGuid>b4f6d622-da6f-49ef-9e0e-7af78f28adfa</webElementGuid>
+      <webElementGuid>ba4cf2f0-54ca-49da-a92c-593602639e6e</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -61,7 +61,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='schedules-screen-2']/div/div/i</value>
-      <webElementGuid>e5f8eab2-a5c1-4a2f-b144-c408b88c73b2</webElementGuid>
+      <webElementGuid>6c63f70a-028e-4abd-be1b-02692ede7834</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -69,6 +69,6 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[2]/div/div/i</value>
-      <webElementGuid>1b6ccaa3-883b-4d73-a8a1-9ec70179f8cf</webElementGuid>
+      <webElementGuid>4dbaf59b-67c6-4af7-a6fd-d9a70a8a442f</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

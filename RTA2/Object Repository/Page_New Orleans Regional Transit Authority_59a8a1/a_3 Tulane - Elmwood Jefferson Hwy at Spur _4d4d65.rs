@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_3 Tulane - Elmwood Jefferson Hwy at Spur _4d4d65</name>
+   <tag></tag>
+   <elementGuidId>84e941ec-9de3-45b9-8dca-eb3af021d421</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#favdropdownSchedule > div.row > div.float-left > span > a</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='favdropdownSchedule']/div/div/span/a</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;3 Tulane - Elmwood • Jefferson Hwy at Spur Station • Elk Place Tulane&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>6cb87926-82af-45f1-b21e-b4e378020dd5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>#</value>
+      <webElementGuid>e683f712-7180-43cf-ad04-5ab7b301ce9d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-route</name>
+      <type>Main</type>
+      <value>3</value>
+      <webElementGuid>45bd50bb-50e4-4cac-84f3-cb8ecc8f649d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-stopid</name>
+      <type>Main</type>
+      <value>753</value>
+      <webElementGuid>07482379-8147-47cc-b6ca-ff37206c1b14</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-direction</name>
+      <type>Main</type>
+      <value>0</value>
+      <webElementGuid>37fa8df0-a4a3-451e-8233-2828630aea12</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>3 Tulane - Elmwood • Jefferson Hwy at Spur Station • Elk Place   Tulane</value>
+      <webElementGuid>52435a4b-11ba-4171-8bc9-ea1547c9a837</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;favdropdownSchedule&quot;)/div[@class=&quot;row&quot;]/div[@class=&quot;float-left&quot;]/span[1]/a[1]</value>
+      <webElementGuid>19cb44f6-8667-4261-9102-db1aec8bf2c8</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='favdropdownSchedule']/div/div/span/a</value>
+      <webElementGuid>a90914f5-ec42-4c64-b60b-e94a54f42e2c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:link</name>
+      <type>Main</type>
+      <value>(//a[contains(text(),'3 Tulane - Elmwood • Jefferson Hwy at Spur Station • Elk Place   Tulane')])[2]</value>
+      <webElementGuid>10238513-a2d6-470c-a5c2-cc9a42ee13c6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='down'])[3]/following::a[1]</value>
+      <webElementGuid>4e7d113d-497d-419d-bed3-32d98ed15e40</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Use interactive map'])[1]/preceding::a[2]</value>
+      <webElementGuid>f24713fa-ca77-42f0-bae1-561475bff894</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Save as favorite'])[2]/preceding::a[2]</value>
+      <webElementGuid>40ecfff3-03d6-4df3-9774-17e6918e3f8e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>(//a[contains(@href, '#')])[21]</value>
+      <webElementGuid>eb791f7a-32b0-43bd-8e7c-6cadab4b0601</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/div/div/span/a</value>
+      <webElementGuid>26654aa5-1a93-4e7f-a80f-48cee15e9a4c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '#' and (text() = '3 Tulane - Elmwood • Jefferson Hwy at Spur Station • Elk Place   Tulane' or . = '3 Tulane - Elmwood • Jefferson Hwy at Spur Station • Elk Place   Tulane')]</value>
+      <webElementGuid>cb94eb03-099f-4bb1-8266-81d225868b94</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

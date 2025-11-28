@@ -6,12 +6,12 @@
    <elementGuidId>75455dc7-d21e-46b6-b41c-d8b406ab9397</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>//*[@id=&quot;ham-icon&quot;]</value>
-      </entry>
-      <entry>
          <key>CSS</key>
          <value>#ham-icon</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='×'])[3]/following::*[name()='svg'][1]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -29,7 +29,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>svg</value>
-      <webElementGuid>ae798ff9-09b8-4ae0-b31b-6e3909111518</webElementGuid>
+      <webElementGuid>1376ddc2-2a07-4241-8b32-f753c9d63b1d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -37,7 +37,7 @@
       <name>id</name>
       <type>Main</type>
       <value>ham-icon</value>
-      <webElementGuid>d2e32f38-8f3a-48eb-bce9-bf097f4c2503</webElementGuid>
+      <webElementGuid>1a7ca7b5-50f2-48cb-8b97-8db85c3f8bc0</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,7 +45,7 @@
       <name>class</name>
       <type>Main</type>
       <value>ham-icon</value>
-      <webElementGuid>939e1a6a-cabc-480b-88e2-af4242040fb7</webElementGuid>
+      <webElementGuid>c149b5c8-4429-43b0-ad50-f24728d11b11</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -53,7 +53,7 @@
       <name>version</name>
       <type>Main</type>
       <value>1.1</value>
-      <webElementGuid>ce284ba4-1d95-4c30-9529-3621ed26fe22</webElementGuid>
+      <webElementGuid>a328b49b-4538-4352-89f7-6590684a4935</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -61,7 +61,7 @@
       <name>viewBox</name>
       <type>Main</type>
       <value>0 0 24 24</value>
-      <webElementGuid>2638132b-2a9b-4797-82c6-dc98159cc6d9</webElementGuid>
+      <webElementGuid>0901ffb7-36b4-4657-92e0-f17e5b957e79</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -69,7 +69,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;ham-icon&quot;)</value>
-      <webElementGuid>a16894ad-e373-41f1-a1d2-f7977da12c6a</webElementGuid>
+      <webElementGuid>bfb91001-2c0e-4bed-9df7-d95b73c601b1</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -77,7 +77,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='×'])[3]/following::*[name()='svg'][1]</value>
-      <webElementGuid>cb329a49-3c0f-426c-b264-73cac85c88a6</webElementGuid>
+      <webElementGuid>4d4e6ce5-8b80-42ee-b5c5-4f5dbf0fb639</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -85,7 +85,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='×'])[2]/following::*[name()='svg'][1]</value>
-      <webElementGuid>5299298b-5ebb-43a3-8a84-c85f1291576c</webElementGuid>
+      <webElementGuid>98d728d5-837c-4ff9-995d-c3fa8cca4039</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -93,7 +93,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Menu'])[1]/preceding::*[name()='svg'][1]</value>
-      <webElementGuid>bda9f171-06db-4577-b8e5-42253aa88ebb</webElementGuid>
+      <webElementGuid>8a8525ff-8ab1-4266-b9fe-61248ba797a4</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -101,7 +101,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='TripPlanner'])[1]/preceding::*[name()='svg'][1]</value>
-      <webElementGuid>cb4fd903-6302-434b-853b-930034555c36</webElementGuid>
+      <webElementGuid>087dca63-8b52-488e-a3bf-83da0a3d4fb6</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -109,6 +109,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//svg[@id = 'ham-icon']</value>
-      <webElementGuid>1f35e8ab-2bfc-4835-b4d6-1736ba8732fa</webElementGuid>
+      <webElementGuid>8aac9bb0-e6b9-427c-9364-1d6563afd122</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

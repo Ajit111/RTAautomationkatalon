@@ -6,12 +6,12 @@
    <elementGuidId>5ad28c42-c646-4e60-90b6-b658c34f26b5</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>//ul[@id='accordion-sidenav']/li/div/i</value>
-      </entry>
-      <entry>
          <key>CSS</key>
          <value>i.fa.fa-caret-down</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//ul[@id='accordion-sidenav']/li/div/i</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -29,7 +29,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>i</value>
-      <webElementGuid>cc0a231a-c9aa-4550-975f-aa09fc36f99d</webElementGuid>
+      <webElementGuid>ae2a8829-314e-4024-93d9-7434483727f2</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -37,7 +37,7 @@
       <name>class</name>
       <type>Main</type>
       <value>fa fa-caret-down</value>
-      <webElementGuid>21beecea-2bd4-434c-b607-b66b0451c172</webElementGuid>
+      <webElementGuid>dcb0ebb4-86ee-44ab-a64c-15328c26ae24</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,7 +45,7 @@
       <name>aria-hidden</name>
       <type>Main</type>
       <value>true</value>
-      <webElementGuid>1305d124-3990-42a0-9ffe-1209b068e04e</webElementGuid>
+      <webElementGuid>34bdbe90-bc68-4621-92a3-abd13fe0221c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -53,7 +53,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;accordion-sidenav&quot;)/li[1]/div[@class=&quot;link&quot;]/i[@class=&quot;fa fa-caret-down&quot;]</value>
-      <webElementGuid>90f664d6-849b-4257-bbfb-765b12f5ce24</webElementGuid>
+      <webElementGuid>d356b0c5-ee78-4e56-847b-94ba2b710871</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -61,7 +61,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//ul[@id='accordion-sidenav']/li/div/i</value>
-      <webElementGuid>d0cb933e-81a1-4849-8cb0-254c87bacbeb</webElementGuid>
+      <webElementGuid>1db471e2-f2c2-4f72-be23-f3cf70f0764d</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -69,6 +69,6 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//i</value>
-      <webElementGuid>633f5ae2-a4b2-404c-bec5-06f98a99faab</webElementGuid>
+      <webElementGuid>4f2503fb-2806-4564-84b9-1a9793223310</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

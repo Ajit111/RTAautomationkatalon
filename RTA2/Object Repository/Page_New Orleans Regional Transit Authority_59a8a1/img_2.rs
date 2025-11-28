@@ -6,19 +6,19 @@
    <elementGuidId>b14f2390-2a25-40ee-a67f-0380a3b752fd</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>//div[@id='map']/div/div[3]/div/div[2]/div/div[3]/div[48]/img</value>
+         <key>CSS</key>
+         <value>div[title=&quot;Elk Place + Tulane&quot;] > img</value>
       </entry>
       <entry>
-         <key>CSS</key>
-         <value>div[title=&quot;Jefferson Hwy. at Central Ave.&quot;] > img</value>
+         <key>XPATH</key>
+         <value>//div[@id='map']/div/div[3]/div/div[2]/div/div[3]/div[6]/img</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
    <smartLocatorCollection>
       <entry>
          <key>SMART_LOCATOR</key>
-         <value>internal:label=&quot;Jefferson Hwy. at Central Ave.&quot;i</value>
+         <value>internal:label=&quot;Elk Place + Tulane&quot;s</value>
       </entry>
    </smartLocatorCollection>
    <smartLocatorEnabled>false</smartLocatorEnabled>
@@ -29,7 +29,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>img</value>
-      <webElementGuid>ffdf5177-ebc7-48b3-b8e6-120a8c817d1f</webElementGuid>
+      <webElementGuid>c1f41254-9db9-4417-8450-eb77102e5e4e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -37,7 +37,7 @@
       <name>src</name>
       <type>Main</type>
       <value>https://maps.gstatic.com/mapfiles/transparent.png</value>
-      <webElementGuid>e36aeabc-aacf-49c7-b754-be5358644440</webElementGuid>
+      <webElementGuid>bb8c7233-e888-4b19-873f-c81b9a436ad9</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,39 +45,39 @@
       <name>draggable</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>d8f43524-e546-4858-845a-40a07e9c7bdc</webElementGuid>
+      <webElementGuid>1e521dd0-1d37-4f95-b2b5-427261c846aa</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath</name>
       <type>Main</type>
-      <value>id(&quot;map&quot;)/div[1]/div[@class=&quot;gm-style&quot;]/div[1]/div[2]/div[1]/div[3]/div[48]/img[1]</value>
-      <webElementGuid>5a666f04-a47b-450b-8d9e-5f494fcc1bad</webElementGuid>
+      <value>id(&quot;map&quot;)/div[1]/div[@class=&quot;gm-style&quot;]/div[1]/div[2]/div[1]/div[3]/div[6]/img[1]</value>
+      <webElementGuid>3eb2c186-cc2b-4b29-aecb-dfec894aa7ec</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:idRelative</name>
       <type>Main</type>
-      <value>//div[@id='map']/div/div[3]/div/div[2]/div/div[3]/div[48]/img</value>
-      <webElementGuid>4ff2b881-a37b-4724-adcd-dd60dead4d40</webElementGuid>
+      <value>//div[@id='map']/div/div[3]/div/div[2]/div/div[3]/div[6]/img</value>
+      <webElementGuid>34824348-8ad7-4bdc-a890-8f76e3d956c1</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:img</name>
       <type>Main</type>
-      <value>(//img[contains(@src,'https://maps.gstatic.com/mapfiles/transparent.png')])[48]</value>
-      <webElementGuid>42a16f41-5d3a-4044-8368-47336ee62e58</webElementGuid>
+      <value>(//img[contains(@src,'https://maps.gstatic.com/mapfiles/transparent.png')])[6]</value>
+      <webElementGuid>05e32c38-1861-4d5c-b35d-00a2d4a4e279</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:position</name>
       <type>Main</type>
-      <value>//div[48]/img</value>
-      <webElementGuid>a304cdba-7cb5-4bc3-97c8-cc84c876b6b7</webElementGuid>
+      <value>//div[3]/div[6]/img</value>
+      <webElementGuid>ea34631f-a404-4049-bd8b-d936ea832089</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -85,7 +85,31 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//img[@src = 'https://maps.gstatic.com/mapfiles/transparent.png']</value>
-      <webElementGuid>a3cc8536-531b-4167-8363-f6ae32bdf23f</webElementGuid>
+      <webElementGuid>43fb603c-3385-4749-aecb-20daa78e5c0e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='map']/div/div[3]/div/div[2]/div/div[3]/div[48]/img</value>
+      <webElementGuid>1890d587-c0ed-46bb-849e-3c4df533108e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:img</name>
+      <type>Main</type>
+      <value>(//img[contains(@src,'https://maps.gstatic.com/mapfiles/transparent.png')])[48]</value>
+      <webElementGuid>e9bb79d6-ba0e-4e3c-ad8a-7ca0fa0ddcaa</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[48]/img</value>
+      <webElementGuid>b8c46e32-d219-4926-87d5-55d123650bee</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -93,7 +117,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='map']/div/div[3]/div/div[2]/div/div[3]/div[47]/img</value>
-      <webElementGuid>cac15bec-88f4-40fb-858e-621efcbae2e9</webElementGuid>
+      <webElementGuid>5c77a9b0-91a9-4224-a900-5f09230968e6</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -101,7 +125,7 @@
       <name>xpath:img</name>
       <type>Main</type>
       <value>(//img[contains(@src,'https://maps.gstatic.com/mapfiles/transparent.png')])[47]</value>
-      <webElementGuid>3d0ef9a3-745b-4dee-8bf0-fddcc78c7f00</webElementGuid>
+      <webElementGuid>f9ac8ed7-4630-41ee-9f7b-3afef776ed86</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -109,6 +133,6 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[47]/img</value>
-      <webElementGuid>811aa7cf-e426-418c-8e40-3f6a8418b212</webElementGuid>
+      <webElementGuid>a0e31ce7-f691-45e8-9e53-108150c6316b</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

@@ -6,12 +6,12 @@
    <elementGuidId>cd32549a-bf13-47bd-9368-c494f6597aaf</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>//a[@id='schedules-tab']</value>
-      </entry>
-      <entry>
          <key>CSS</key>
          <value>#schedules-tab</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//a[@id='schedules-tab']</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -29,7 +29,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>a</value>
-      <webElementGuid>cf82e24f-4b67-41db-9be3-eec549f78f99</webElementGuid>
+      <webElementGuid>d34ca40b-ca3f-4b4b-8f34-1530db2eed67</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -37,7 +37,7 @@
       <name>class</name>
       <type>Main</type>
       <value>nav-link maps-schedules </value>
-      <webElementGuid>7e7d24ed-3a1b-42fc-8504-886b783fc2db</webElementGuid>
+      <webElementGuid>1ef737e4-5adc-4c0c-b925-03896f137828</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -45,7 +45,7 @@
       <name>id</name>
       <type>Main</type>
       <value>schedules-tab</value>
-      <webElementGuid>6223e59c-70e4-4a36-96da-cecc6e26e94c</webElementGuid>
+      <webElementGuid>e76ace04-ceec-4f44-ae1b-0e17450987d0</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -53,7 +53,7 @@
       <name>data-toggle</name>
       <type>Main</type>
       <value>tab</value>
-      <webElementGuid>8860d083-27eb-4832-a04a-ee8f836b744f</webElementGuid>
+      <webElementGuid>868b4bd8-6224-4c80-9271-b8deed1b1502</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -61,7 +61,7 @@
       <name>href</name>
       <type>Main</type>
       <value>#schedules</value>
-      <webElementGuid>46d31881-0271-42e2-9fc2-5de69948ab08</webElementGuid>
+      <webElementGuid>9f489b89-7839-4fe6-80d0-da1365c115f7</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -69,7 +69,7 @@
       <name>role</name>
       <type>Main</type>
       <value>tab</value>
-      <webElementGuid>f1cdce10-99e0-4d7a-a641-a72a646215ee</webElementGuid>
+      <webElementGuid>c4c62915-308b-44d7-98fb-802a79c69610</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -77,7 +77,7 @@
       <name>aria-controls</name>
       <type>Main</type>
       <value>schedules</value>
-      <webElementGuid>65f69b08-1458-4bb2-a07d-a082b30f9c70</webElementGuid>
+      <webElementGuid>14e41827-88cb-40d5-805f-5c0c175b1385</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -85,7 +85,7 @@
       <name>aria-selected</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>500321d7-3a6c-47df-99ef-f709ca69b313</webElementGuid>
+      <webElementGuid>8039e421-7b66-4e8c-98c8-4aed2dad726d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -93,7 +93,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Routes &amp;  Schedules</value>
-      <webElementGuid>c647ca0a-b10c-456b-b4e5-5c428c4605ea</webElementGuid>
+      <webElementGuid>678c6bb2-a67e-4332-b1c7-d8d2e7380f2d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -101,7 +101,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;schedules-tab&quot;)</value>
-      <webElementGuid>cb042a55-ebe3-416c-8e31-aefacbcd136f</webElementGuid>
+      <webElementGuid>7aea711e-967f-4fef-aba0-a760afe969b1</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>true</isSelected>
@@ -109,7 +109,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//a[@id='schedules-tab']</value>
-      <webElementGuid>dc90c6bd-891e-42c0-a897-3d6fe8f566ed</webElementGuid>
+      <webElementGuid>4676406a-95a6-462d-ad9b-710606320a5f</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -117,7 +117,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//ul[@id='myTab']/li[3]/a</value>
-      <webElementGuid>f172bb02-6718-4315-82d2-7e967a2b5126</webElementGuid>
+      <webElementGuid>8fd0d36e-1508-481f-89af-46794fdc658b</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -125,7 +125,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='TripPlanner'])[1]/following::a[2]</value>
-      <webElementGuid>60d371b1-9e42-436a-828f-d7be476e5dd7</webElementGuid>
+      <webElementGuid>cd131851-1d10-4afb-9535-a8eb04f1dfeb</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -133,7 +133,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Get Info Near'])[1]/preceding::a[1]</value>
-      <webElementGuid>5f28ccc7-8fb1-451e-90db-4bd04088a365</webElementGuid>
+      <webElementGuid>65f58e5d-6016-47bd-9116-55c5e03972c6</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -141,7 +141,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Select Route/Stop'])[1]/preceding::a[1]</value>
-      <webElementGuid>5a9eb2ec-187b-4802-b790-1f258ca62fa6</webElementGuid>
+      <webElementGuid>24c6f593-4055-4116-bed1-fba971d424c4</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -149,7 +149,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>//*/text()[normalize-space(.)='Routes &amp;']/parent::*</value>
-      <webElementGuid>a87981cc-eef2-45aa-b2e7-91ca52374d7c</webElementGuid>
+      <webElementGuid>ccc51a26-ef57-4186-a189-29c4fa10a780</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -157,7 +157,7 @@
       <name>xpath:href</name>
       <type>Main</type>
       <value>//a[contains(@href, '#schedules')]</value>
-      <webElementGuid>6bbc5636-497b-444e-9edd-416c1db7ebcb</webElementGuid>
+      <webElementGuid>2a1b652c-a03a-479c-bc8d-2b633705c5a1</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -165,7 +165,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div/ul/li[3]/a</value>
-      <webElementGuid>f91cb113-a956-43ee-9adf-08261ba0e3ff</webElementGuid>
+      <webElementGuid>40052642-da1d-435c-a046-459f06c94ab3</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -173,6 +173,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//a[@id = 'schedules-tab' and @href = '#schedules' and (text() = 'Routes &amp;  Schedules' or . = 'Routes &amp;  Schedules')]</value>
-      <webElementGuid>edac28b2-9bb5-4b1f-8310-33e2470fa10d</webElementGuid>
+      <webElementGuid>e4a221d1-26b6-4d0f-ab1e-2b5bfe7cc05a</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Bus Stops</description>
+   <name>Bus Stops</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>00108d21-af0d-49a8-80eb-5a66bcc1c5ee</testCaseGuid>
+</TestCaseEntity>
